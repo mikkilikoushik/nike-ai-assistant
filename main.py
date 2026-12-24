@@ -202,7 +202,7 @@ Type 'back' to return
 
         if "start hand mode" in cmd:
             self.speak("Hand mode activated.")
-            self.hand_process = subprocess.Popen(["python", "ex.py"])
+            self.hand_process = subprocess.Popen(["python", "opencv_file.py"])
 
         elif "stop hand mode" in cmd:
             self.speak("Hand mode stopped.")
